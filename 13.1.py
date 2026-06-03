@@ -1,0 +1,20 @@
+class Restaurant:
+    def __init__(self, restaurant_name, cuisine_type):
+        self.restaurant_name=restaurant_name
+        self.cuisine_type=cuisine_type
+    def describe_restaurant(self):
+        print(f"Ресторан называется {self.restaurant_name}")
+        print(f"Тип кухни {self.cuisine_type}")
+    def open_restaurant(self):
+        print(f"{self.restaurant_name} открыт!")
+newrest=Restaurant("Папа Миша","Русская")
+
+print(newrest.restaurant_name)
+print(newrest.cuisine_type)
+newrest.describe_restaurant()
+newrest.open_restaurant()
+
+
+
+
+
